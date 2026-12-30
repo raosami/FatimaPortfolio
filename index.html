@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fatima Ahsan | Business Development Lead</title>
 <meta name="description" content="Portfolio of Fatima Ahsan, Senior Business Development Lead, Client Relations &amp; Sales Growth Specialist.">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -251,6 +253,17 @@ h1.name{
 .edu-body h3{font-size:1.02rem;font-weight:600;color:#fff;line-height:1.4}
 .edu-body .school{font-size:.85rem;font-weight:500;color:var(--pink);margin-top:4px}
 .edu-when{font-size:.74rem;letter-spacing:.08em;color:var(--mut);white-space:nowrap}
+
+/* ---------- recommendation ---------- */
+.rec{margin:26px 0 0;padding:clamp(24px,3.4vw,40px);border-radius:20px;background:var(--panel);border:1px solid var(--line)}
+.rec blockquote{margin:0;display:grid;gap:14px;max-width:78ch;font-size:.94rem;line-height:1.85;color:var(--txt)}
+.rec figcaption{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px 30px}
+.rec-photo{width:160px;height:160px;flex:none;border-radius:50%;object-fit:cover;border:2px solid rgba(247,215,116,.6)}
+.rec-who{flex:1 1 230px;min-width:0}
+.rec-who a{font-size:1.02rem;font-weight:600;color:#fff;text-decoration:none}
+.rec-who a:hover{color:var(--pink)}
+.rec-who p{font-size:.8rem;line-height:1.7;color:var(--mut);margin-top:4px}
+.rec-who p.rel{color:var(--pink)}
 
 /* ---------- contact ---------- */
 .cinfo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:26px 30px;margin-top:6px}
@@ -1116,10 +1129,37 @@ body.locked{overflow:hidden}
   </div>
 </section>
 
+<!-- ======== RECOMMENDATION ======== -->
+<section class="sec" id="recommendation">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="n">07</span>Recommendation<span class="rule"></span></div>
+    <h2 class="ed">What my <em>mentor</em> says.</h2>
+
+    <figure class="rec">
+      <blockquote cite="https://www.linkedin.com/in/muhammadsamiullah-ai/">
+        <p>I have had the pleasure of knowing Fatima since our university days, where she was my junior and someone I closely mentored. Even early on, her relentless work ethic, intellectual curiosity, and natural leadership stood out.</p>
+        <p>Today, watching her excel as a Business Development Lead comes as no surprise. Fatima possesses a rare blend of strategic vision and execution prowess she knows how to build meaningful client relationships, identify growth opportunities, and drive projects forward with precision. She is deeply driven, adaptable, and brings incredible positive energy to every team she is part of.</p>
+        <p>Any organization would be lucky to have Fatima on board. I wholeheartedly recommend her for any future business development or leadership endeavors!</p>
+      </blockquote>
+      <figcaption>
+        <img class="rec-photo" src="sami.jpg?v=2" alt="Muhammad Sami Ullah" width="480" height="480" loading="lazy">
+        <div class="rec-who">
+          <a href="https://www.linkedin.com/in/muhammadsamiullah-ai/" target="_blank" rel="noopener">Muhammad Sami Ullah</a>
+          <p>Full Stack AI/ML Product Eng. | Intelligent Automation &amp; Computer Vision | Researcher &bull; Tech Writer &amp; Mentor | Data Scientist</p>
+          <p class="rel">Fatima&rsquo;s mentor &middot; September 13, 2026</p>
+        </div>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/muhammadsamiullah-ai/" target="_blank" rel="noopener">View LinkedIn
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12.2l-4.6-4.6L14 6l7 6-7 6-1.4-1.4 4.6-4.6H5z"/></svg>
+        </a>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
 <!-- ======== CONTACT ======== -->
 <section class="sec" id="contact">
   <div class="wrap reveal">
-    <div class="eyebrow"><span class="n">07</span>Contact<span class="rule"></span></div>
+    <div class="eyebrow"><span class="n">08</span>Contact<span class="rule"></span></div>
     <h2 class="ed">Tell me what you <em>need</em>.</h2>
     <p class="sub">Tell me what you need and I will come back to you.</p>
 
@@ -1288,7 +1328,7 @@ document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
       anchors.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
     });
   }, {rootMargin:'-45% 0px -50% 0px'});
-  ['home','about','services','tools','experience','education','contact'].forEach(function(id){
+  ['home','about','services','tools','experience','education','recommendation','contact'].forEach(function(id){
     var el = document.getElementById(id); if (el) spy.observe(el);
   });
 
